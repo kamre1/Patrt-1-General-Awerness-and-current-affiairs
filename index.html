@@ -1,0 +1,1445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Part-I General Awareness - Study Material & MCQs</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .nav-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+            background: #f8f9fa;
+            flex-wrap: wrap;
+        }
+
+        .nav-btn {
+            padding: 12px 25px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .nav-btn:hover {
+            background: #764ba2;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+        }
+
+        .nav-btn.active {
+            background: #764ba2;
+            transform: scale(1.05);
+        }
+
+        .content-section {
+            display: none;
+            padding: 40px;
+        }
+
+        .content-section.active {
+            display: block;
+        }
+
+        .topic-section {
+            margin-bottom: 40px;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .topic-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+
+        .topic-content {
+            padding: 25px;
+            background: #f8f9fa;
+        }
+
+        .topic-content h3 {
+            color: #667eea;
+            margin: 20px 0 10px 0;
+            font-size: 1.3em;
+        }
+
+        .topic-content h4 {
+            color: #764ba2;
+            margin: 15px 0 8px 0;
+            font-size: 1.1em;
+        }
+
+        .topic-content ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        .topic-content li {
+            margin-bottom: 8px;
+        }
+
+        .highlight {
+            background: #fff3cd;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+
+        .important-box {
+            background: #d4edda;
+            border-left: 5px solid #28a745;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        table th {
+            background: #667eea;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: bold;
+        }
+
+        table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        table tr:hover {
+            background: #f0f0f0;
+        }
+
+        .mcq-container {
+            padding: 30px;
+        }
+
+        .mcq-question {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .mcq-question:hover {
+            border-color: #667eea;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .question-number {
+            background: #667eea;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            display: inline-block;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .topic-tag {
+            background: #28a745;
+            color: white;
+            padding: 6px 12px;
+            border-radius: 15px;
+            display: inline-block;
+            margin-left: 10px;
+            font-size: 0.85em;
+        }
+
+        .question-text {
+            font-size: 1.1em;
+            color: #333;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        .options {
+            margin-left: 10px;
+        }
+
+        .option {
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background: #f8f9fa;
+        }
+
+        .option:hover {
+            background: #e9ecef;
+        }
+
+        .answer-section {
+            background: #d4edda;
+            border: 2px solid #28a745;
+            border-radius: 10px;
+            padding: 30px;
+            margin-top: 30px;
+        }
+
+        .answer-section h2 {
+            color: #155724;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .answers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 15px;
+        }
+
+        .answer-item {
+            background: white;
+            padding: 12px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: bold;
+            border: 2px solid #28a745;
+        }
+
+        .print-btn {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1em;
+            border-radius: 30px;
+            cursor: pointer;
+            margin: 20px auto;
+            display: block;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        }
+
+        .print-btn:hover {
+            background: #764ba2;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+        }
+
+        @media print {
+            .nav-buttons, .print-btn {
+                display: none;
+            }
+            .content-section {
+                display: block !important;
+                page-break-after: always;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.5em;
+            }
+            .nav-buttons {
+                flex-direction: column;
+            }
+            .answers-grid {
+                grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📚 PART-I: GENERAL AWARENESS</h1>
+            <p>Complete Study Material + 60 Practice MCQs</p>
+            <p>Target: 6-7/10 marks | Daily Time: 30-40 minutes</p>
+        </div>
+
+        <div class="nav-buttons">
+            <button class="nav-btn active" onclick="showSection('content', this)">📖 Study Content</button>
+            <button class="nav-btn" onclick="showSection('mcq', this)">❓ Practice MCQs (60 Questions)</button>
+            <button class="nav-btn" onclick="showSection('answers', this)">✅ Check Answers</button>
+        </div>
+
+        <!-- STUDY CONTENT SECTION -->
+        <div id="content" class="content-section active">
+            <div class="topic-section">
+                <div class="topic-header">1. CURRENT AFFAIRS IN EDUCATION FIELD ⭐ (MOST IMPORTANT)</div>
+                <div class="topic-content">
+                    <h3>Digital Education Initiatives:</h3>
+                    
+                    <h4>DIKSHA Platform:</h4>
+                    <ul>
+                        <li><span class="highlight">Digital Infrastructure for Knowledge Sharing</span></li>
+                        <li>Teachers ke liye training content</li>
+                        <li>Students ke liye e-learning material</li>
+                        <li>QR coded textbooks</li>
+                    </ul>
+
+                    <h4>PM eVIDYA:</h4>
+                    <ul>
+                        <li><span class="highlight">One Nation One Digital Platform</span></li>
+                        <li>TV channels for classes 1-12 (One Class One Channel)</li>
+                        <li>SWAYAM PRABHA - 34 DTH channels</li>
+                        <li>Radio, podcasts, online content</li>
+                    </ul>
+
+                    <h4>SWAYAM:</h4>
+                    <ul>
+                        <li><span class="highlight">Study Webs of Active Learning for Young Aspiring Minds</span></li>
+                        <li>Free online courses</li>
+                        <li>College aur university level education</li>
+                        <li>9th class se post-graduation tak</li>
+                    </ul>
+
+                    <h4>NISHTHA:</h4>
+                    <ul>
+                        <li><span class="highlight">National Initiative for School Heads and Teachers Holistic Advancement</span></li>
+                        <li>World's largest teacher training program</li>
+                        <li>Elementary stage ke teachers ko train karna</li>
+                    </ul>
+
+                    <h3>Government Schemes:</h3>
+                    
+                    <div class="important-box">
+                        <strong>Samagra Shiksha Abhiyan:</strong> School education ko improve karne ke liye integrated scheme (Pre-school se Class 12 tak)
+                    </div>
+
+                    <div class="important-box">
+                        <strong>PM POSHAN (Mid-Day Meal):</strong> Students ko nutritious food, school attendance badhane ke liye
+                    </div>
+
+                    <div class="important-box">
+                        <strong>Beti Bachao Beti Padhao:</strong> Girl child education aur gender equality
+                    </div>
+
+                    <h3>Recent Educational Reforms:</h3>
+                    <ul>
+                        <li><strong>CUET:</strong> Common University Entrance Test - Central universities ke liye</li>
+                        <li><strong>National Credit Framework (NCrF):</strong> School, higher education, vocational training ko integrate</li>
+                        <li><strong>Academic Bank of Credits (ABC):</strong> Credits save aur transfer</li>
+                        <li><strong>Multiple Entry-Exit:</strong> Higher education mein flexibility</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="topic-section">
+                <div class="topic-header">2. IMPORTANT DAYS & DATES ⭐ (EASY SCORING)</div>
+                <div class="topic-content">
+                    <h3>National Days:</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Day</th>
+                                <th>Significance</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>26 January</strong></td>
+                                <td>Republic Day</td>
+                                <td>Constitution came into force (1950)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>15 August</strong></td>
+                                <td>Independence Day</td>
+                                <td>India got freedom (1947)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>2 October</strong></td>
+                                <td>Gandhi Jayanti</td>
+                                <td>Mahatma Gandhi's birthday</td>
+                            </tr>
+                            <tr>
+                                <td><strong>14 November</strong></td>
+                                <td>Children's Day</td>
+                                <td>Jawaharlal Nehru's birthday</td>
+                            </tr>
+                            <tr>
+                                <td><strong>26 November</strong></td>
+                                <td>Constitution Day</td>
+                                <td>Constitution adopted (1949)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>25 December</strong></td>
+                                <td>Good Governance Day</td>
+                                <td>Atal Bihari Vajpayee's birthday</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h3>International Days (Important):</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Day</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>24 January</strong></td><td>International Day of Education</td></tr>
+                            <tr><td><strong>8 March</strong></td><td>International Women's Day</td></tr>
+                            <tr><td><strong>22 April</strong></td><td>Earth Day</td></tr>
+                            <tr><td><strong>1 May</strong></td><td>Labour Day / International Workers' Day</td></tr>
+                            <tr><td><strong>5 June</strong></td><td>World Environment Day</td></tr>
+                            <tr><td><strong>21 June</strong></td><td>International Yoga Day</td></tr>
+                            <tr><td><strong>5 September</strong></td><td>Teachers' Day (Dr. Radhakrishnan)</td></tr>
+                            <tr><td><strong>8 September</strong></td><td>International Literacy Day</td></tr>
+                            <tr><td><strong>5 October</strong></td><td>World Teachers' Day</td></tr>
+                            <tr><td><strong>24 October</strong></td><td>United Nations Day</td></tr>
+                            <tr><td><strong>10 December</strong></td><td>Human Rights Day</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="topic-section">
+                <div class="topic-header">3. SPORTS & AWARDS</div>
+                <div class="topic-content">
+                    <h3>National Awards:</h3>
+                    <ul>
+                        <li><strong>Bharat Ratna:</strong> Highest civilian award</li>
+                        <li><strong>Padma Vibhushan:</strong> 2nd highest</li>
+                        <li><strong>Padma Bhushan:</strong> 3rd highest</li>
+                        <li><strong>Padma Shri:</strong> 4th highest</li>
+                    </ul>
+
+                    <h3>Sports Awards:</h3>
+                    <ul>
+                        <li><strong>Major Dhyan Chand Khel Ratna:</strong> Highest sports award (pehle Rajiv Gandhi Khel Ratna)</li>
+                        <li><strong>Arjuna Award:</strong> Outstanding sports performance</li>
+                        <li><strong>Dronacharya Award:</strong> Best coach</li>
+                        <li><strong>Dhyan Chand Award:</strong> Lifetime achievement in sports</li>
+                    </ul>
+
+                    <h3>Famous Indian Sports Stars:</h3>
+                    <ul>
+                        <li><strong>Neeraj Chopra:</strong> Javelin throw (Olympic Gold 2021)</li>
+                        <li><strong>PV Sindhu:</strong> Badminton (2 Olympic medals)</li>
+                        <li><strong>Mirabai Chanu:</strong> Weightlifting (Olympic Silver)</li>
+                        <li><strong>Mary Kom:</strong> Boxing (6-time world champion)</li>
+                        <li><strong>Virat Kohli, Rohit Sharma:</strong> Cricket</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="topic-section">
+                <div class="topic-header">4. INDIAN HISTORY (Basic Facts)</div>
+                <div class="topic-content">
+                    <h3>Freedom Movement Timeline:</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Year</th>
+                                <th>Event</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>1857</strong></td><td>First War of Independence (Sepoy Mutiny)</td></tr>
+                            <tr><td><strong>1885</strong></td><td>Indian National Congress formed</td></tr>
+                            <tr><td><strong>1905</strong></td><td>Partition of Bengal</td></tr>
+                            <tr><td><strong>1919</strong></td><td>Jallianwala Bagh Massacre</td></tr>
+                            <tr><td><strong>1920-22</strong></td><td>Non-Cooperation Movement</td></tr>
+                            <tr><td><strong>1930</strong></td><td>Dandi March (Salt Satyagraha)</td></tr>
+                            <tr><td><strong>1942</strong></td><td>Quit India Movement</td></tr>
+                            <tr><td><strong>15 Aug 1947</strong></td><td>Independence Day</td></tr>
+                        </tbody>
+                    </table>
+
+                    <h3>Important Freedom Fighters:</h3>
+                    <ul>
+                        <li><strong>Mahatma Gandhi:</strong> Father of Nation, Non-violence movement</li>
+                        <li><strong>Jawaharlal Nehru:</strong> First Prime Minister</li>
+                        <li><strong>Sardar Vallabhbhai Patel:</strong> Iron Man of India, united 562 princely states</li>
+                        <li><strong>Subhash Chandra Bose:</strong> Azad Hind Fauj (INA)</li>
+                        <li><strong>Bhagat Singh:</strong> Revolutionary, martyred at age 23</li>
+                        <li><strong>Dr. B.R. Ambedkar:</strong> Constitution maker</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="topic-section">
+                <div class="topic-header">5. INDIAN GEOGRAPHY (Basic)</div>
+                <div class="topic-content">
+                    <h3>Quick Facts:</h3>
+                    <ul>
+                        <li><strong>Total States:</strong> 28</li>
+                        <li><strong>Union Territories:</strong> 8</li>
+                        <li><strong>Capital:</strong> New Delhi</li>
+                        <li><strong>Largest State (Area):</strong> Rajasthan</li>
+                        <li><strong>Smallest State:</strong> Goa</li>
+                        <li><strong>Most Populated State:</strong> Uttar Pradesh</li>
+                    </ul>
+
+                    <h3>Major Rivers:</h3>
+                    <ul>
+                        <li><strong>Ganga:</strong> Longest river, originates from Gangotri (Uttarakhand)</li>
+                        <li><strong>Brahmaputra:</strong> Flows through Assam</li>
+                        <li><strong>Yamuna:</strong> Joins Ganga at Prayagraj</li>
+                        <li><strong>Godavari:</strong> Longest river in South India</li>
+                        <li><strong>Krishna, Kaveri:</strong> South Indian rivers</li>
+                    </ul>
+
+                    <h3>Mountain Ranges:</h3>
+                    <ul>
+                        <li><strong>Himalayas:</strong> Highest mountain range, Mt. Everest (8,849m)</li>
+                        <li><strong>Western Ghats:</strong> Along western coast</li>
+                        <li><strong>Eastern Ghats:</strong> Along eastern coast</li>
+                        <li><strong>Vindhya, Satpura:</strong> Central India</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="topic-section">
+                <div class="topic-header">6. INDIAN POLITY (Basic)</div>
+                <div class="topic-content">
+                    <h3>Constitution Facts:</h3>
+                    <ul>
+                        <li><strong>Adopted:</strong> 26 November 1949</li>
+                        <li><strong>Came into force:</strong> 26 January 1950</li>
+                        <li><strong>Father of Constitution:</strong> Dr. B.R. Ambedkar</li>
+                        <li><strong>Longest written constitution</strong> in the world</li>
+                        <li><strong>Total Articles:</strong> 395 (originally), now 470+</li>
+                        <li><strong>Total Parts:</strong> 22 (originally), now 25</li>
+                    </ul>
+
+                    <h3>Government Structure:</h3>
+                    <div class="important-box">
+                        <strong>Central Government:</strong>
+                        <ul>
+                            <li><strong>President:</strong> Head of State (ceremonial)</li>
+                            <li><strong>Prime Minister:</strong> Head of Government (real power)</li>
+                            <li><strong>Parliament:</strong> Lok Sabha (543 members) + Rajya Sabha (245 members)</li>
+                            <li><strong>Supreme Court:</strong> Highest judicial authority</li>
+                        </ul>
+                    </div>
+
+                    <h3>Fundamental Rights (6):</h3>
+                    <ol>
+                        <li><strong>Right to Equality</strong> (Articles 14-18)</li>
+                        <li><strong>Right to Freedom</strong> (Articles 19-22)</li>
+                        <li><strong>Right against Exploitation</strong> (Articles 23-24)</li>
+                        <li><strong>Right to Freedom of Religion</strong> (Articles 25-28)</li>
+                        <li><strong>Cultural and Educational Rights</strong> (Articles 29-30)</li>
+                        <li><strong>Right to Constitutional Remedies</strong> (Article 32)</li>
+                    </ol>
+                    <p><em>Note: Right to Property ab Fundamental Right nahi hai, Article 300A ke under Legal Right hai</em></p>
+                </div>
+            </div>
+
+            <div class="topic-section">
+                <div class="topic-header">7. BOOKS & AUTHORS</div>
+                <div class="topic-content">
+                    <h3>Famous Indian Authors & Their Books:</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Author</th>
+                                <th>Famous Books</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>Rabindranath Tagore</strong></td><td>Gitanjali (Nobel Prize 1913)</td></tr>
+                            <tr><td><strong>Premchand</strong></td><td>Godan, Rangbhoomi, Nirmala</td></tr>
+                            <tr><td><strong>R.K. Narayan</strong></td><td>Malgudi Days, The Guide</td></tr>
+                            <tr><td><strong>APJ Abdul Kalam</strong></td><td>Wings of Fire, Ignited Minds</td></tr>
+                            <tr><td><strong>Ruskin Bond</strong></td><td>The Room on the Roof, The Blue Umbrella</td></tr>
+                            <tr><td><strong>Arundhati Roy</strong></td><td>The God of Small Things (Booker Prize)</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="topic-section">
+                <div class="topic-header">8. SCIENCE & TECHNOLOGY</div>
+                <div class="topic-content">
+                    <h3>ISRO Space Missions:</h3>
+                    <ul>
+                        <li><strong>Chandrayaan-3 (2023):</strong> Successful soft landing on Moon's south pole</li>
+                        <li><strong>Mangalyaan (Mars Orbiter Mission):</strong> India's first Mars mission</li>
+                        <li><strong>Aditya-L1:</strong> First solar mission to study the Sun</li>
+                        <li><strong>Gaganyaan:</strong> Upcoming manned space mission</li>
+                    </ul>
+
+                    <h3>Recent Tech Developments:</h3>
+                    <ul>
+                        <li><strong>5G Technology:</strong> Rollout across India</li>
+                        <li><strong>Digital Payments:</strong> UPI growth (PhonePe, Google Pay, Paytm)</li>
+                        <li><strong>AI & Machine Learning:</strong> Various applications</li>
+                        <li><strong>Electric Vehicles:</strong> Growing adoption</li>
+                    </ul>
+                </div>
+            </div>
+
+            <button class="print-btn" onclick="window.print()">🖨️ Print Study Material</button>
+        </div>
+
+        <!-- MCQ SECTION -->
+        <div id="mcq" class="content-section">
+            <div class="mcq-container">
+                <h1 style="text-align: center; color: #667eea; margin-bottom: 30px;">60 Practice MCQs</h1>
+
+                <!-- Question 1 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 1</div>
+                    <div class="question-text">DIKSHA platform ka full form kya hai?</div>
+                    <div class="options">
+                        <div class="option">(a) Digital Infrastructure for Knowledge Sharing and Advancement</div>
+                        <div class="option">(b) Digital Infrastructure for Knowledge Sharing</div>
+                        <div class="option">(c) Digital India for Knowledge Sharing</div>
+                        <div class="option">(d) Digital Initiative for Knowledge and Skills Handling</div>
+                    </div>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 2</div>
+                    <div class="question-text">PM eVIDYA scheme kis ministry ke under hai?</div>
+                    <div class="options">
+                        <div class="option">(a) Ministry of Electronics and IT</div>
+                        <div class="option">(b) Ministry of Education</div>
+                        <div class="option">(c) Ministry of Science and Technology</div>
+                        <div class="option">(d) Ministry of Skill Development</div>
+                    </div>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 3</div>
+                    <div class="question-text">NISHTHA program kis ke liye hai?</div>
+                    <div class="options">
+                        <div class="option">(a) Students</div>
+                        <div class="option">(b) Teachers</div>
+                        <div class="option">(c) Parents</div>
+                        <div class="option">(d) School Management</div>
+                    </div>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 4</div>
+                    <div class="question-text">Republic Day kab manaya jata hai?</div>
+                    <div class="options">
+                        <div class="option">(a) 15 August</div>
+                        <div class="option">(b) 26 January</div>
+                        <div class="option">(c) 2 October</div>
+                        <div class="option">(d) 14 November</div>
+                    </div>
+                </div>
+
+                <!-- Question 5 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 5</div>
+                    <div class="question-text">International Day of Education kab manaya jata hai?</div>
+                    <div class="options">
+                        <div class="option">(a) 5 September</div>
+                        <div class="option">(b) 24 January</div>
+                        <div class="option">(c) 8 September</div>
+                        <div class="option">(d) 5 October</div>
+                    </div>
+                </div>
+
+                <!-- Question 6 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 6</div>
+                    <div class="question-text">Teacher's Day kab manaya jata hai?</div>
+                    <div class="options">
+                        <div class="option">(a) 5 October</div>
+                        <div class="option">(b) 5 September</div>
+                        <div class="option">(c) 14 November</div>
+                        <div class="option">(d) 8 September</div>
+                    </div>
+                </div>
+
+                <!-- Question 7 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 7</div>
+                    <div class="question-text">Bharat Ratna award kis field mein diya jata hai?</div>
+                    <div class="options">
+                        <div class="option">(a) Sirf sports mein</div>
+                        <div class="option">(b) Sirf arts mein</div>
+                        <div class="option">(c) Kisi bhi field mein exceptional service ke liye</div>
+                        <div class="option">(d) Sirf science mein</div>
+                    </div>
+                </div>
+
+                <!-- Question 8 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 8</div>
+                    <div class="question-text">Major Dhyan Chand Khel Ratna Award pehle kis naam se jaana jata tha?</div>
+                    <div class="options">
+                        <div class="option">(a) Arjuna Award</div>
+                        <div class="option">(b) Dronacharya Award</div>
+                        <div class="option">(c) Rajiv Gandhi Khel Ratna</div>
+                        <div class="option">(d) Bharat Ratna</div>
+                    </div>
+                </div>
+
+                <!-- Question 9 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 9</div>
+                    <div class="question-text">Neeraj Chopra kis sport se related hain?</div>
+                    <div class="options">
+                        <div class="option">(a) Badminton</div>
+                        <div class="option">(b) Javelin Throw</div>
+                        <div class="option">(c) Wrestling</div>
+                        <div class="option">(d) Boxing</div>
+                    </div>
+                </div>
+
+                <!-- Question 10 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 10</div>
+                    <div class="question-text">First War of Independence kab hua tha?</div>
+                    <div class="options">
+                        <div class="option">(a) 1857</div>
+                        <div class="option">(b) 1885</div>
+                        <div class="option">(c) 1947</div>
+                        <div class="option">(d) 1919</div>
+                    </div>
+                </div>
+
+                <!-- Question 11 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 11</div>
+                    <div class="question-text">Indian National Congress ki sthapna kab hui?</div>
+                    <div class="options">
+                        <div class="option">(a) 1857</div>
+                        <div class="option">(b) 1885</div>
+                        <div class="option">(c) 1905</div>
+                        <div class="option">(d) 1947</div>
+                    </div>
+                </div>
+
+                <!-- Question 12 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 12</div>
+                    <div class="question-text">Dandi March kis year mein hui thi?</div>
+                    <div class="options">
+                        <div class="option">(a) 1920</div>
+                        <div class="option">(b) 1930</div>
+                        <div class="option">(c) 1942</div>
+                        <div class="option">(d) 1947</div>
+                    </div>
+                </div>
+
+                <!-- Question 13 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 13</div>
+                    <div class="question-text">"Father of Nation" kise kaha jata hai?</div>
+                    <div class="options">
+                        <div class="option">(a) Jawaharlal Nehru</div>
+                        <div class="option">(b) Mahatma Gandhi</div>
+                        <div class="option">(c) Subhash Chandra Bose</div>
+                        <div class="option">(d) Sardar Patel</div>
+                    </div>
+                </div>
+
+                <!-- Question 14 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 14</div>
+                    <div class="question-text">"Iron Man of India" kaun the?</div>
+                    <div class="options">
+                        <div class="option">(a) Mahatma Gandhi</div>
+                        <div class="option">(b) Bhagat Singh</div>
+                        <div class="option">(c) Sardar Vallabhbhai Patel</div>
+                        <div class="option">(d) Dr. B.R. Ambedkar</div>
+                    </div>
+                </div>
+
+                <!-- Question 15 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 15</div>
+                    <div class="question-text">India mein kitne states hain?</div>
+                    <div class="options">
+                        <div class="option">(a) 26</div>
+                        <div class="option">(b) 28</div>
+                        <div class="option">(c) 29</div>
+                        <div class="option">(d) 30</div>
+                    </div>
+                </div>
+
+                <!-- Question 16 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 16</div>
+                    <div class="question-text">India mein kitne Union Territories hain?</div>
+                    <div class="options">
+                        <div class="option">(a) 6</div>
+                        <div class="option">(b) 7</div>
+                        <div class="option">(c) 8</div>
+                        <div class="option">(d) 9</div>
+                    </div>
+                </div>
+
+                <!-- Question 17 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 17</div>
+                    <div class="question-text">Area ke hisab se India ka sabse bada state kaun sa hai?</div>
+                    <div class="options">
+                        <div class="option">(a) Madhya Pradesh</div>
+                        <div class="option">(b) Maharashtra</div>
+                        <div class="option">(c) Rajasthan</div>
+                        <div class="option">(d) Uttar Pradesh</div>
+                    </div>
+                </div>
+
+                <!-- Question 18 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 18</div>
+                    <div class="question-text">India ki sabse lambi nadi kaun si hai?</div>
+                    <div class="options">
+                        <div class="option">(a) Yamuna</div>
+                        <div class="option">(b) Ganga</div>
+                        <div class="option">(c) Brahmaputra</div>
+                        <div class="option">(d) Godavari</div>
+                    </div>
+                </div>
+
+                <!-- Question 19 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 19</div>
+                    <div class="question-text">Ganga nadi kahan se nikalti hai?</div>
+                    <div class="options">
+                        <div class="option">(a) Yamunotri</div>
+                        <div class="option">(b) Gangotri</div>
+                        <div class="option">(c) Kedarnath</div>
+                        <div class="option">(d) Badrinath</div>
+                    </div>
+                </div>
+
+                <!-- Question 20 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 20</div>
+                    <div class="question-text">Indian Constitution kab adopt hua tha?</div>
+                    <div class="options">
+                        <div class="option">(a) 15 August 1947</div>
+                        <div class="option">(b) 26 January 1950</div>
+                        <div class="option">(c) 26 November 1949</div>
+                        <div class="option">(d) 2 October 1949</div>
+                    </div>
+                </div>
+
+                <!-- Question 21 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 21</div>
+                    <div class="question-text">Indian Constitution kab enforce hua (lagu hua)?</div>
+                    <div class="options">
+                        <div class="option">(a) 26 November 1949</div>
+                        <div class="option">(b) 26 January 1950</div>
+                        <div class="option">(c) 15 August 1947</div>
+                        <div class="option">(d) 2 October 1950</div>
+                    </div>
+                </div>
+
+                <!-- Question 22 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 22</div>
+                    <div class="question-text">"Father of Indian Constitution" kise kaha jata hai?</div>
+                    <div class="options">
+                        <div class="option">(a) Mahatma Gandhi</div>
+                        <div class="option">(b) Jawaharlal Nehru</div>
+                        <div class="option">(c) Dr. B.R. Ambedkar</div>
+                        <div class="option">(d) Sardar Patel</div>
+                    </div>
+                </div>
+
+                <!-- Question 23 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 23</div>
+                    <div class="question-text">Kitne Fundamental Rights hain Indian Constitution mein?</div>
+                    <div class="options">
+                        <div class="option">(a) 5</div>
+                        <div class="option">(b) 6</div>
+                        <div class="option">(c) 7</div>
+                        <div class="option">(d) 8</div>
+                    </div>
+                </div>
+
+                <!-- Question 24 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 24</div>
+                    <div class="question-text">Lok Sabha mein kitne members hain?</div>
+                    <div class="options">
+                        <div class="option">(a) 545</div>
+                        <div class="option">(b) 543</div>
+                        <div class="option">(c) 552</div>
+                        <div class="option">(d) 550</div>
+                    </div>
+                </div>
+
+                <!-- Question 25 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 25</div>
+                    <div class="question-text">India ke President ki appointment kaun karta hai?</div>
+                    <div class="options">
+                        <div class="option">(a) Prime Minister</div>
+                        <div class="option">(b) Electoral College</div>
+                        <div class="option">(c) Parliament</div>
+                        <div class="option">(d) Chief Justice</div>
+                    </div>
+                </div>
+
+                <!-- Question 26 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 26</div>
+                    <div class="question-text">"Gitanjali" kis author ne likhi thi?</div>
+                    <div class="options">
+                        <div class="option">(a) Premchand</div>
+                        <div class="option">(b) R.K. Narayan</div>
+                        <div class="option">(c) Rabindranath Tagore</div>
+                        <div class="option">(d) Ruskin Bond</div>
+                    </div>
+                </div>
+
+                <!-- Question 27 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 27</div>
+                    <div class="question-text">"Wings of Fire" autobiography kiske bare mein hai?</div>
+                    <div class="options">
+                        <div class="option">(a) Jawaharlal Nehru</div>
+                        <div class="option">(b) Mahatma Gandhi</div>
+                        <div class="option">(c) APJ Abdul Kalam</div>
+                        <div class="option">(d) Subhash Chandra Bose</div>
+                    </div>
+                </div>
+
+                <!-- Question 28 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 28</div>
+                    <div class="question-text">SWAYAM platform kis purpose ke liye hai?</div>
+                    <div class="options">
+                        <div class="option">(a) Teacher training</div>
+                        <div class="option">(b) Online courses (Class 9 to Post-graduation)</div>
+                        <div class="option">(c) Digital textbooks</div>
+                        <div class="option">(d) Mid-day meals</div>
+                    </div>
+                </div>
+
+                <!-- Question 29 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 29</div>
+                    <div class="question-text">Samagra Shiksha Abhiyan kis level tak cover karta hai?</div>
+                    <div class="options">
+                        <div class="option">(a) Pre-school se Class 10</div>
+                        <div class="option">(b) Class 1 se Class 12</div>
+                        <div class="option">(c) Pre-school se Class 12</div>
+                        <div class="option">(d) Class 6 se Class 12</div>
+                    </div>
+                </div>
+
+                <!-- Question 30 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 30</div>
+                    <div class="question-text">CUET ka full form kya hai?</div>
+                    <div class="options">
+                        <div class="option">(a) Common University Entrance Test</div>
+                        <div class="option">(b) Central University Examination Test</div>
+                        <div class="option">(c) Common Undergraduate Entrance Test</div>
+                        <div class="option">(d) Central Undergraduate Entrance Test</div>
+                    </div>
+                </div>
+
+                <!-- Question 31 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 31</div>
+                    <div class="question-text">International Yoga Day kab manaya jata hai?</div>
+                    <div class="options">
+                        <div class="option">(a) 5 June</div>
+                        <div class="option">(b) 21 June</div>
+                        <div class="option">(c) 15 August</div>
+                        <div class="option">(d) 2 October</div>
+                    </div>
+                </div>
+
+                <!-- Question 32 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 32</div>
+                    <div class="question-text">World Environment Day kab manaya jata hai?</div>
+                    <div class="options">
+                        <div class="option">(a) 5 June</div>
+                        <div class="option">(b) 22 April</div>
+                        <div class="option">(c) 21 June</div>
+                        <div class="option">(d) 8 March</div>
+                    </div>
+                </div>
+
+                <!-- Question 33 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 33</div>
+                    <div class="question-text">Constitution Day kab manaya jata hai?</div>
+                    <div class="options">
+                        <div class="option">(a) 26 January</div>
+                        <div class="option">(b) 26 November</div>
+                        <div class="option">(c) 15 August</div>
+                        <div class="option">(d) 2 October</div>
+                    </div>
+                </div>
+
+                <!-- Question 34 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 34</div>
+                    <div class="question-text">Chandrayaan-3 mission ka main objective kya tha?</div>
+                    <div class="options">
+                        <div class="option">(a) Mars landing</div>
+                        <div class="option">(b) Moon's south pole pe soft landing</div>
+                        <div class="option">(c) Sun study</div>
+                        <div class="option">(d) Satellite launch</div>
+                    </div>
+                </div>
+
+                <!-- Question 35 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 35</div>
+                    <div class="question-text">ISRO ka full form kya hai?</div>
+                    <div class="options">
+                        <div class="option">(a) Indian Space Research Organisation</div>
+                        <div class="option">(b) Indian Science Research Organisation</div>
+                        <div class="option">(c) International Space Research Organisation</div>
+                        <div class="option">(d) Indian Satellite Research Organisation</div>
+                    </div>
+                </div>
+
+                <!-- Question 36 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 36</div>
+                    <div class="question-text">Dronacharya Award kise diya jata hai?</div>
+                    <div class="options">
+                        <div class="option">(a) Best player ko</div>
+                        <div class="option">(b) Best coach ko</div>
+                        <div class="option">(c) Best referee ko</div>
+                        <div class="option">(d) Best commentator ko</div>
+                    </div>
+                </div>
+
+                <!-- Question 37 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 37</div>
+                    <div class="question-text">Jallianwala Bagh Massacre kis year mein hua tha?</div>
+                    <div class="options">
+                        <div class="option">(a) 1905</div>
+                        <div class="option">(b) 1919</div>
+                        <div class="option">(c) 1930</div>
+                        <div class="option">(d) 1942</div>
+                    </div>
+                </div>
+
+                <!-- Question 38 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 38</div>
+                    <div class="question-text">Quit India Movement kis year mein shuru hui?</div>
+                    <div class="options">
+                        <div class="option">(a) 1920</div>
+                        <div class="option">(b) 1930</div>
+                        <div class="option">(c) 1942</div>
+                        <div class="option">(d) 1947</div>
+                    </div>
+                </div>
+
+                <!-- Question 39 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 39</div>
+                    <div class="question-text">India ki sabse chhoti state kaun si hai?</div>
+                    <div class="options">
+                        <div class="option">(a) Sikkim</div>
+                        <div class="option">(b) Goa</div>
+                        <div class="option">(c) Tripura</div>
+                        <div class="option">(d) Manipur</div>
+                    </div>
+                </div>
+
+                <!-- Question 40 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 40</div>
+                    <div class="question-text">South India ki sabse lambi nadi kaun si hai?</div>
+                    <div class="options">
+                        <div class="option">(a) Krishna</div>
+                        <div class="option">(b) Kaveri</div>
+                        <div class="option">(c) Godavari</div>
+                        <div class="option">(d) Narmada</div>
+                    </div>
+                </div>
+
+                <!-- Question 41 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 41</div>
+                    <div class="question-text">Right to Constitutional Remedies kis Article mein hai?</div>
+                    <div class="options">
+                        <div class="option">(a) Article 14</div>
+                        <div class="option">(b) Article 19</div>
+                        <div class="option">(c) Article 32</div>
+                        <div class="option">(d) Article 21</div>
+                    </div>
+                </div>
+
+                <!-- Question 42 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 42</div>
+                    <div class="question-text">Rajya Sabha mein maximum kitne members ho sakte hain?</div>
+                    <div class="options">
+                        <div class="option">(a) 238</div>
+                        <div class="option">(b) 245</div>
+                        <div class="option">(c) 250</div>
+                        <div class="option">(d) 260</div>
+                    </div>
+                </div>
+
+                <!-- Question 43 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 43</div>
+                    <div class="question-text">PM POSHAN scheme pehle kis naam se jaani jati thi?</div>
+                    <div class="options">
+                        <div class="option">(a) Mid-Day Meal Scheme</div>
+                        <div class="option">(b) Annapurna Yojana</div>
+                        <div class="option">(c) Nutrition Mission</div>
+                        <div class="option">(d) Food Security Scheme</div>
+                    </div>
+                </div>
+
+                <!-- Question 44 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 44</div>
+                    <div class="question-text">Beti Bachao Beti Padhao scheme ka main objective kya hai?</div>
+                    <div class="options">
+                        <div class="option">(a) Girl child education aur gender equality</div>
+                        <div class="option">(b) Women empowerment</div>
+                        <div class="option">(c) Financial inclusion</div>
+                        <div class="option">(d) Health services</div>
+                    </div>
+                </div>
+
+                <!-- Question 45 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 45</div>
+                    <div class="question-text">International Literacy Day kab manaya jata hai?</div>
+                    <div class="options">
+                        <div class="option">(a) 5 September</div>
+                        <div class="option">(b) 8 September</div>
+                        <div class="option">(c) 24 January</div>
+                        <div class="option">(d) 5 October</div>
+                    </div>
+                </div>
+
+                <!-- Question 46 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 46</div>
+                    <div class="question-text">Children's Day kab manaya jata hai?</div>
+                    <div class="options">
+                        <div class="option">(a) 2 October</div>
+                        <div class="option">(b) 14 November</div>
+                        <div class="option">(c) 26 January</div>
+                        <div class="option">(d) 15 August</div>
+                    </div>
+                </div>
+
+                <!-- Question 47 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 47</div>
+                    <div class="question-text">PV Sindhu kis sport se related hain?</div>
+                    <div class="options">
+                        <div class="option">(a) Tennis</div>
+                        <div class="option">(b) Badminton</div>
+                        <div class="option">(c) Table Tennis</div>
+                        <div class="option">(d) Squash</div>
+                    </div>
+                </div>
+
+                <!-- Question 48 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 48</div>
+                    <div class="question-text">Azad Hind Fauj (Indian National Army) ki sthapna kisne ki?</div>
+                    <div class="options">
+                        <div class="option">(a) Mahatma Gandhi</div>
+                        <div class="option">(b) Jawaharlal Nehru</div>
+                        <div class="option">(c) Subhash Chandra Bose</div>
+                        <div class="option">(d) Bhagat Singh</div>
+                    </div>
+                </div>
+
+                <!-- Question 49 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 49</div>
+                    <div class="question-text">India ka sabse highest mountain peak kaun sa hai?</div>
+                    <div class="options">
+                        <div class="option">(a) K2 (Godwin-Austen)</div>
+                        <div class="option">(b) Kanchenjunga</div>
+                        <div class="option">(c) Nanda Devi</div>
+                        <div class="option">(d) Mount Everest</div>
+                    </div>
+                </div>
+
+                <!-- Question 50 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 50</div>
+                    <div class="question-text">RBI (Reserve Bank of India) ke current Governor kaun hain?</div>
+                    <div class="options">
+                        <div class="option">(a) Urjit Patel</div>
+                        <div class="option">(b) Raghuram Rajan</div>
+                        <div class="option">(c) Shaktikanta Das</div>
+                        <div class="option">(d) D. Subbarao</div>
+                    </div>
+                </div>
+
+                <!-- Question 51 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 51</div>
+                    <div class="question-text">Academic Bank of Credits (ABC) ka main purpose kya hai?</div>
+                    <div class="options">
+                        <div class="option">(a) Financial loans provide karna</div>
+                        <div class="option">(b) Credits save aur transfer karna</div>
+                        <div class="option">(c) Banking education dena</div>
+                        <div class="option">(d) Scholarship provide karna</div>
+                    </div>
+                </div>
+
+                <!-- Question 52 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 52</div>
+                    <div class="question-text">Partition of Bengal kis year mein hua tha?</div>
+                    <div class="options">
+                        <div class="option">(a) 1885</div>
+                        <div class="option">(b) 1905</div>
+                        <div class="option">(c) 1919</div>
+                        <div class="option">(d) 1947</div>
+                    </div>
+                </div>
+
+                <!-- Question 53 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 53</div>
+                    <div class="question-text">Population ke hisab se India ka sabse bada state kaun sa hai?</div>
+                    <div class="options">
+                        <div class="option">(a) Maharashtra</div>
+                        <div class="option">(b) Bihar</div>
+                        <div class="option">(c) Uttar Pradesh</div>
+                        <div class="option">(d) West Bengal</div>
+                    </div>
+                </div>
+
+                <!-- Question 54 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 54</div>
+                    <div class="question-text">UPI (Unified Payments Interface) kis organization ne develop kiya?</div>
+                    <div class="options">
+                        <div class="option">(a) RBI</div>
+                        <div class="option">(b) NPCI (National Payments Corporation of India)</div>
+                        <div class="option">(c) SBI</div>
+                        <div class="option">(d) SEBI</div>
+                    </div>
+                </div>
+
+                <!-- Question 55 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 55</div>
+                    <div class="question-text">International Women's Day kab manaya jata hai?</div>
+                    <div class="options">
+                        <div class="option">(a) 8 March</div>
+                        <div class="option">(b) 8 September</div>
+                        <div class="option">(c) 15 August</div>
+                        <div class="option">(d) 14 November</div>
+                    </div>
+                </div>
+
+                <!-- Question 56 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 56</div>
+                    <div class="question-text">Aditya-L1 mission kis purpose ke liye hai?</div>
+                    <div class="options">
+                        <div class="option">(a) Moon study</div>
+                        <div class="option">(b) Mars study</div>
+                        <div class="option">(c) Sun study</div>
+                        <div class="option">(d) Venus study</div>
+                    </div>
+                </div>
+
+                <!-- Question 57 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 57</div>
+                    <div class="question-text">"Godan" novel kisne likha tha?</div>
+                    <div class="options">
+                        <div class="option">(a) Rabindranath Tagore</div>
+                        <div class="option">(b) Premchand</div>
+                        <div class="option">(c) R.K. Narayan</div>
+                        <div class="option">(d) Ruskin Bond</div>
+                    </div>
+                </div>
+
+                <!-- Question 58 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 58</div>
+                    <div class="question-text">United Nations Day kab manaya jata hai?</div>
+                    <div class="options">
+                        <div class="option">(a) 24 October</div>
+                        <div class="option">(b) 10 December</div>
+                        <div class="option">(c) 5 June</div>
+                        <div class="option">(d) 21 June</div>
+                    </div>
+                </div>
+
+                <!-- Question 59 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 59</div>
+                    <div class="question-text">Human Rights Day kab manaya jata hai?</div>
+                    <div class="options">
+                        <div class="option">(a) 10 December</div>
+                        <div class="option">(b) 24 October</div>
+                        <div class="option">(c) 26 November</div>
+                        <div class="option">(d) 8 March</div>
+                    </div>
+                </div>
+
+                <!-- Question 60 -->
+                <div class="mcq-question">
+                    <div class="question-number">Question 60</div>
+                    <div class="question-text">Earth Day kab manaya jata hai?</div>
+                    <div class="options">
+                        <div class="option">(a) 5 June</div>
+                        <div class="option">(b) 22 April</div>
+                        <div class="option">(c) 21 June</div>
+                        <div class="option">(d) 8 September</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ANSWERS SECTION -->
+        <div id="answers" class="content-section">
+            <div class="answer-section">
+                <h2>📝 Answer Key - All 60 MCQs</h2>
+                <div class="answers-grid">
+                    <div class="answer-item">Q1: (b)</div>
+                    <div class="answer-item">Q2: (b)</div>
+                    <div class="answer-item">Q3: (b)</div>
+                    <div class="answer-item">Q4: (b)</div>
+                    <div class="answer-item">Q5: (b)</div>
+                    <div class="answer-item">Q6: (b)</div>
+                    <div class="answer-item">Q7: (c)</div>
+                    <div class="answer-item">Q8: (c)</div>
+                    <div class="answer-item">Q9: (b)</div>
+                    <div class="answer-item">Q10: (a)</div>
+                    <div class="answer-item">Q11: (b)</div>
+                    <div class="answer-item">Q12: (b)</div>
+                    <div class="answer-item">Q13: (b)</div>
+                    <div class="answer-item">Q14: (c)</div>
+                    <div class="answer-item">Q15: (b)</div>
+                    <div class="answer-item">Q16: (c)</div>
+                    <div class="answer-item">Q17: (c)</div>
+                    <div class="answer-item">Q18: (b)</div>
+                    <div class="answer-item">Q19: (b)</div>
+                    <div class="answer-item">Q20: (c)</div>
+                    <div class="answer-item">Q21: (b)</div>
+                    <div class="answer-item">Q22: (c)</div>
+                    <div class="answer-item">Q23: (b)</div>
+                    <div class="answer-item">Q24: (b)</div>
+                    <div class="answer-item">Q25: (b)</div>
+                    <div class="answer-item">Q26: (c)</div>
+                    <div class="answer-item">Q27: (c)</div>
+                    <div class="answer-item">Q28: (b)</div>
+                    <div class="answer-item">Q29: (c)</div>
+                    <div class="answer-item">Q30: (a)</div>
+                    <div class="answer-item">Q31: (b)</div>
+                    <div class="answer-item">Q32: (a)</div>
+                    <div class="answer-item">Q33: (b)</div>
+                    <div class="answer-item">Q34: (b)</div>
+                    <div class="answer-item">Q35: (a)</div>
+                    <div class="answer-item">Q36: (b)</div>
+                    <div class="answer-item">Q37: (b)</div>
+                    <div class="answer-item">Q38: (c)</div>
+                    <div class="answer-item">Q39: (b)</div>
+                    <div class="answer-item">Q40: (c)</div>
+                    <div class="answer-item">Q41: (c)</div>
+                    <div class="answer-item">Q42: (b)</div>
+                    <div class="answer-item">Q43: (a)</div>
+                    <div class="answer-item">Q44: (a)</div>
+                    <div class="answer-item">Q45: (b)</div>
+                    <div class="answer-item">Q46: (b)</div>
+                    <div class="answer-item">Q47: (b)</div>
+                    <div class="answer-item">Q48: (c)</div>
+                    <div class="answer-item">Q49: (b)</div>
+                    <div class="answer-item">Q50: (c)</div>
+                    <div class="answer-item">Q51: (b)</div>
+                    <div class="answer-item">Q52: (b)</div>
+                    <div class="answer-item">Q53: (c)</div>
+                    <div class="answer-item">Q54: (b)</div>
+                    <div class="answer-item">Q55: (a)</div>
+                    <div class="answer-item">Q56: (c)</div>
+                    <div class="answer-item">Q57: (b)</div>
+                    <div class="answer-item">Q58: (a)</div>
+                    <div class="answer-item">Q59: (a)</div>
+                    <div class="answer-item">Q60: (b)</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showSection(sectionId, button) {
+            const sections = document.querySelectorAll('.content-section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+
+            const buttons = document.querySelectorAll('.nav-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('active');
+            });
+
+            document.getElementById(sectionId).classList.add('active');
+            button.classList.add('active');
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
